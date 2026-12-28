@@ -1,0 +1,9 @@
+# C++ compiled binaries
+*_bin
+*.o
+build/
+
+# Python cache
+__pycache__/
+*.pyc
+venv/
